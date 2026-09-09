@@ -1,0 +1,2 @@
+# informatica
+Esercizi di informatica
